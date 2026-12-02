@@ -88,6 +88,7 @@ proyectos prácticos y aprendizaje constante.
 ## Education
 
 **Ingeniería de Software — UNIMINUTO**
+
 **Técnico en programación de software libre - IUtede**
 
 Formación orientada al análisis, diseño, desarrollo y
